@@ -1,0 +1,318 @@
+#workskin p {
+  font-size: 110%;
+}
+
+body,
+#inner.wrapper {
+  background: rgba(225, 220, 220, 0.874) !important;
+  color: #2f2365 !important;
+}
+
+#header {
+  background-image: url("https://i.postimg.cc/6q8v5zkK/u-https-wallpapercave-com-wp-wp9916189.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-color: #23c6d2;
+}
+
+#header .logo,
+#header h1 sup {
+  display: none !important;
+}
+
+#header h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 15em;
+  margin: 0;
+}
+
+#header h1 a::before {
+  content: url("https://i.postimg.cc/P5QxxKD1/292d0f1d6599932932ba56622d1a3c1a.png");
+  display: block;
+}
+
+#header h1 a span {
+  display: none !important;
+}
+
+#header .heading {
+  height: 15em;
+}
+
+#header .primary {
+  background: black;
+}
+
+#header .heading a {
+  color: #ED6F0E;
+}
+
+#greeting a {
+  color: #ED6F0E !important;
+  font-weight: bold;
+}
+
+#dashboard a:hover:before {
+  content: '❤︎ ';
+  color: red;
+}
+
+#dashboard {
+  color: #4a2e3f !important;
+  background: black !important;
+  border: 5px solid white;
+  padding: 0.75em 1em;
+  max-width: 390px;
+  font-size: 0.9em;
+  line-height: 1.3em;
+}
+
+#header #greeting a:hover:before {
+  content: '❤︎ ';
+  color: red;
+}
+
+#dashboard a {
+  color: #ED6F0E !important;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+#dashboard a:hover {
+  color: #fff200 !important;
+  border-color: #fff200 !important;
+  background: black;
+  padding: 0.1em 0.4em;
+}
+
+#dashboard .current {
+  background: #2c2423 !important;
+  color: #473830 !important;
+  padding: 0.2em 0.5em;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+form blockquote.userstuff,
+input,
+textarea,
+select,
+button {
+  background: black !important;
+  color: white !important;
+  border: 2px solid white;
+}
+
+fieldset {
+  background: black !important;
+  border: 3px solid white !important;
+}
+
+.toggled form,
+.dynamic form {
+  padding: .5em !important;
+  border: 2px solid #ff6219 !important;
+  background: rgba(189, 163, 163, 0.85) !important;
+  color: #4a2e3f !important;
+  text-shadow: none !important;
+}
+
+a {
+  color: #ED6F0E;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+
+dl.meta,
+.listbox,
+fieldset fieldset.listbox,
+li.blurb {
+  background: black !important;
+  border: 3px solid #d05001;
+  color: white !important;
+}
+
+dl.meta,
+.listbox,
+fieldset fieldset.listbox,
+li.blurb a{
+  color: #ED6F0E !important;
+}
+
+#footer {
+  background: black;
+  color: white;
+  border-top: 3px solid #d14200;
+}
+
+.actions a,
+.actions input[type="submit"],
+ul.navigation.actions li a,
+span.submit.actions input.button {
+  background: black !important;
+  border: 3px solid #ED6F0E !important;
+  color: #fff !important;
+  padding: 0.1em .5em;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.current,
+#dashboard .current {
+  background: #000000 !important;
+  color: white !important;
+  border: 2px solid #ffffff !important;
+}
+
+p.kudos {
+  background: none !important;
+  position: relative;
+  padding-left: 100px;
+  min-height: 80px;
+  font-weight: bold;
+  color: #d64004 !important;
+}
+
+p.kudos::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -20px;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  background: url("https://i.imgur.com/6lhQnEe.png") no-repeat center center;
+  background-size: contain;
+}
+
+p.kudos,
+p.kudos a,
+p.kudos span {
+  color: #ED6F0E !important;
+  text-shadow: none !important;
+}
+
+.warnings .tag,
+.work .warning a.tag,
+dt.warning.tags a,
+dd.warning.tags a,
+.relationships .tag,
+.work .relationships a.tag,
+dt.relationship.tags,
+dd.relationship.tags a,
+.characters .tag,
+.work .characters a.tag,
+dt.character.tags,
+dd.character.tags a,
+.freeforms .tag,
+.work .freeforms a.tag,
+dt.freeform.tags,
+dd.freeform.tags a {
+  display: inline-block;
+  padding: 0.1em 0.5em;
+  margin: 0 0.1em 0.1em 0;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-decoration: none;
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  box-shadow: none;
+}
+
+.warnings .tag,
+.work .warning a.tag,
+dt.warning.tags a,
+dd.warning.tags a {
+  background-color: rgba(245, 205, 186, 0.8);
+  color: #000 !important;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dt.relationship.tags,
+dd.relationship.tags a {
+  background-color: rgba(242, 170, 103, 0.85);
+}
+
+.characters .tag,
+.work .characters a.tag,
+dt.character.tags,
+dd.character.tags a {
+  background-color: rgba(247, 134, 85, 0.907);
+}
+
+.freeforms .tag,
+.work .freeforms a.tag,
+dt.freeform.tags,
+dd.freeform.tags a {
+  background-color: rgba(213, 91, 42, 0.9);
+  color: #000 !important;
+}
+
+.warnings .tag:hover,
+.work .warning a.tag:hover,
+.relationships .tag:hover,
+.work .relationships a.tag:hover,
+.characters .tag:hover,
+.work .characters a.tag:hover,
+.freeforms .tag:hover,
+.work .freeforms a.tag:hover {
+  filter: brightness(1.15);
+  cursor: pointer;
+}
+
+#dashboard.own {
+  border-top: 5px solid white;
+  border-bottom: 5px solid white;
+}
+..comment h4.byline::before {
+  content: "*";
+}
+
+.comment h4.byline a{
+  color:white !important;
+}
+
+.comment h4.byline {
+  background: linear-gradient(90deg,rgba(6, 0, 112, 1) 0%, rgba(9, 9, 121, 1) 33%, rgba(0, 212, 255, 1) 100%);
+  color: white !important;
+}
+
+li.comment {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 3.5px solid white!important;
+}
+
+
+
+/*
+
+these are filters to block tags and users from appearing in tags, search results, and comments!
+for tags, copy and paste the link from "/tags", and be sure to add a comma after if you add more
+for users, go to their profile for their user ID, and put the numbers where i wrote "numberid"
+
+.blurb:has(a[href*="/tags/AI/works" i]),
+.blurb:has(a[href*="/tags/AI_Generated/works" i]){
+  display: none !important;
+}
+
+.user-numberid {
+  display: none !important;
+}
+
+.user-numberid {
+  display: none !important;
+}
+
+*/
